@@ -8,7 +8,9 @@
 - ***i unfortunately will have to add the shipping fee to your base fee for the artwork, i would be shipping from canada and some of our rates get a bit crazy to pay out of pocket after already having done the labor, apologies again!***
 
 #### here are some examples of my traditional work, if you're wondering if you want to purchase some (as always, more can be found on my instagram, which i update more frequently!): 
-###### example of a traditional commission i did for @phthonic on instagram of his OC Miras:
+##### recent example of a traditional commission i did for @phthonic on instagram of his OC Miras:
+<p align="center"> <img src="./github-site-images/
+Screenshot_2026-11-27_18-24-14.png" width="300>
 
 ###### more examples. these are some of my personal works, so of course, everything would be tailored to your liking
 <p align="center">
